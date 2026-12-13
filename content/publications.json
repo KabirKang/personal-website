@@ -1,0 +1,25 @@
+[
+  {
+    "id": "kang26m",
+    "title": "Instance-Level Costs for Nuanced Classifier Evaluation",
+    "authors": ["Kabir Kang", "Stephen Mussmann"],
+    "venue": "International Conference on Machine Learning (ICML)",
+    "year": 2026,
+    "pages": ["55687", "55699"],
+    "volume": "306",
+    "format": "Poster presentation",
+    "paper": "https://proceedings.mlr.press/v306/kang26m.html",
+    "pdf": "kang26m.pdf",
+    "code": "https://github.com/KabirKang/instance-level-costs-paper-icml",
+    "bibtex": "pmlr-v306-kang26m.bib",
+    "figure": {
+      "src": "nec-figure.png",
+      "width": 492,
+      "height": 288,
+      "alt": "Paired bars show normalized excess cost below standard error rate in all three fine-tuned models: Jigsaw, Turkey, and iNaturalist.",
+      "caption": "Figure 1b · Fine-tuned models"
+    },
+    "summary": "Standard error rates give every misclassification equal weight. We derive normalized excess cost (NEC) from contextual bandit regret to account for instance-dependent costs. Across the evaluated benchmarks, errors often concentrate on lower-cost examples, and the tested cost-aware methods yield inconsistent gains.",
+    "study": "Summer 2025 – Summer 2026 · Four real-world datasets with up to 1.8 million examples, including vision-language model annotations for 9,956 iNaturalist images."
+  }
+]

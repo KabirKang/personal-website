@@ -1,0 +1,15 @@
+{
+  "name": "Kabir Kang",
+  "url": "https://kabirkang.com/",
+  "email": "kabirkang@gatech.edu",
+  "github": "https://github.com/KabirKang",
+  "linkedin": "https://www.linkedin.com/in/kabirkang",
+  "institution": "Georgia Institute of Technology",
+  "institutionUrl": "https://www.cc.gatech.edu/",
+  "advisor": "Stephen Mussmann",
+  "advisorUrl": "https://steve.mussmann.us/",
+  "interests": ["machine learning evaluation", "learning under distribution shift", "efficient nearest-neighbor search"],
+  "applicationNote": "I am applying to PhD programs in Computer Science for Fall 2027.",
+  "updated": "2026-12-12",
+  "headshot": null
+}

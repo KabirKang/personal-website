@@ -1,0 +1,6 @@
+[
+  {"company": "GigaBrain", "role": "Senior Software Engineer", "date": "Mar 2023 – Sep 2023", "description": "Classification and embedding pipelines for semantic search and recommendations."},
+  {"company": "Amazon", "role": "Software Engineer, AWS CodeDeploy / Amazon Music", "date": "Oct 2019 – Feb 2023", "description": "Distributed orchestration, concurrency control, and fault tolerance."},
+  {"company": "Honey", "role": "Software Engineer", "date": "Oct 2017 – May 2019"},
+  {"company": "Verbling", "role": "Software Engineer", "date": "Aug 2015 – Sep 2017"}
+]

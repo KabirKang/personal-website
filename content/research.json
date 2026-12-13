@@ -1,0 +1,19 @@
+[
+  {
+    "title": "Cover Tree Algorithms for Nearest-Neighbor Search",
+    "date": "Fall 2026 – Present",
+    "context": "Ongoing · Human-Augmented Analytics Group (HAAG)",
+    "description": "I investigate cover trees for efficient nearest-neighbor search in vector databases. My current work focuses on insertion strategies that preserve tree invariants and on how those invariants support pruning during search. I am evaluating how insertion and pruning choices affect search efficiency."
+  },
+  {
+    "title": "Synthetic Data for Domain Generalization",
+    "date": "Spring 2025",
+    "context": "Funded Graduate Research Assistant appointment",
+    "description": "I investigated diffusion-generated camera-trap images for wildlife classification on WILDS iWildCam. I generated images with Stable Diffusion 3.5 and compared ResNet-50 classifiers trained on real and synthetic data across several training sample budgets. In preliminary in-distribution evaluations, classifiers trained on synthetic data performed worse than the real-data baselines."
+  },
+  {
+    "title": "Interpretable Phrase Features for Image Classification",
+    "date": "Fall 2024",
+    "description": "I constructed interpretable phrase features for LVIS using cosine similarities between frozen SigLIP image and text embeddings. I evaluated zero-shot and supervised classifiers and explored iterative phrase selection to address classification errors and examine the relationship between feature interpretability and predictive performance."
+  }
+]

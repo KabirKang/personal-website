@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>$title</title>
+  <meta name="description" content="$description">
+  <link rel="canonical" href="$url">
+  <meta property="og:type" content="profile">
+  <meta property="og:title" content="$title">
+  <meta property="og:description" content="$description">
+  <meta property="og:url" content="$url">
+  <meta property="og:site_name" content="$name">
+  <meta property="profile:first_name" content="Kabir">
+  <meta property="profile:last_name" content="Kang">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script type="application/ld+json">$schema</script>
+  <script src="citation.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <div class="container">
+    <header class="masthead">
+      <a class="affiliation" href="$institution_url">Georgia Tech</a>
+      <nav aria-label="Page sections">
+        <a href="#publications">Publications</a>
+        <a href="#research">Research</a>
+        <a href="#talks">Talks</a>
+        <a href="#education">Education</a>
+      </nav>
+    </header>
+    <main id="main">
+      <header class="intro">
+        <div class="bio">
+          <h1>$name</h1>
+          <p>I am a master’s student in Computer Science at the <a href="$institution_url">$institution</a>, specializing in machine learning. I conduct research with Professor <a href="$advisor_url">$advisor</a>.</p>
+          <p>My research interests include machine learning evaluation, learning under distribution shift, and efficient algorithms for nearest-neighbor search. I am particularly interested in developing methods that better capture the practical consequences of machine learning predictions.</p>
+          <p>Previously, I worked as a software engineer at Amazon, Honey, and several technology startups. I hold a B.S. in Computer Science from Oregon State University and a B.A. in Economics from the University of Southern California.</p>
+          $application_note
+          <ul class="links" aria-label="Contact and profiles">
+            <li><a href="mailto:$email">Email</a></li>
+            <li><a href="cv.pdf" download="Kabir_Kang_Academic_CV.pdf">CV <span class="link-note">(PDF)</span></a></li>
+            $scholar
+            <li><a href="$github">GitHub</a></li>
+            <li><a href="$linkedin">LinkedIn</a></li>
+          </ul>
+        </div>
+        $headshot
+      </header>
+      <section id="publications" aria-labelledby="publications-heading">
+        <h2 id="publications-heading">Publications</h2>
+        $publications
+      </section>
+      <section id="research" aria-labelledby="research-heading">
+        <h2 id="research-heading">Research</h2>
+        <p class="section-intro">Georgia Tech · Advised by <a href="$advisor_url">$advisor</a> · Fall 2024–Present</p>
+        $research
+      </section>
+      <section id="talks" aria-labelledby="talks-heading">
+        <h2 id="talks-heading">Talks and Presentations</h2>
+        $talks
+      </section>
+      <section id="education" aria-labelledby="education-heading">
+        <h2 id="education-heading">Education</h2>
+        $education
+      </section>
+      <section id="experience" aria-labelledby="experience-heading">
+        <h2 id="experience-heading">Selected Professional Experience</h2>
+        $experience
+      </section>
+    </main>
+    <footer>Last updated <time datetime="$updated">$updated_label</time></footer>
+  </div>
+</body>
+</html>
